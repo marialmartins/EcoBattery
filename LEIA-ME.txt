@@ -1,0 +1,15 @@
+ECOBATTERY — protótipo de apresentação
+
+1. Extraia o ZIP em uma pasta. Mantenha simulador.py e dados_baterias.xlsx juntos.
+2. No Windows, abra um terminal nessa pasta. Execute:
+   python -m pip install -r requirements.txt
+   python -m streamlit run simulador.py
+3. O painel abre no navegador. Não necessita de internet após instalar as dependências.
+4. Edite a aba Dados do Excel, salve e clique em Recarregar valores do Excel.
+   Os controles do painel também podem ser alterados sem modificar o arquivo.
+5. Demonstre o cenário inicial e depois reduza o número de ciclos da LFP para 300.
+   A intensidade climática aumenta e a conclusão se inverte no modelo.
+
+ATENÇÃO: estudo exploratório parcial. Os valores técnicos são hipotéticos.
+Os fatores climáticos arredondados incluem produção e fim de vida.
+A comparação não é uma avaliação completa de ciclo de vida.
