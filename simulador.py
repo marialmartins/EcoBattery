@@ -1,4 +1,4 @@
-"""EcoBattery — execute: python -m streamlit run simulador.py"""
+"""EcoBattery — execute: git"""
 from pathlib import Path
 from math import ceil, isfinite
 from openpyxl import load_workbook
@@ -106,3 +106,5 @@ def app():
 
 if __name__ == '__main__':
     app()
+
+# maria luiza martins ferreira - fundamentos de química para engenharia 2
